@@ -28,5 +28,7 @@ This repository contains a collection of Python-based solutions for modern finan
 ## 🧰 Tech Stack
 
 Language: Python
+
 Data Science: Pandas, NumPy, Matplotlib, Seaborn
+
 Quantitative: Statsmodels, Arch, Scipy
