@@ -25,6 +25,13 @@ This repository contains a collection of Python-based solutions for modern finan
   * Volatility Modeling: Implementing ARCH, GARCH, and EGARCH models.
   * Risk Metrics: Estimating Value at Risk (VaR) and Expected Shortfall (ES).
 
+4. Credit Risk in Python
+  * Financial Data Preparation and Cleaning
+  * Development of Default Probability (DP) Models: Implementation and comparison of Logistic Regression and Gradient Boosted Trees (XGBoost/LightGBM) algorithms to predict the probability of payment default.
+  * Advanced Evaluation and Trade-offs: Use of financial sector-specific metrics such as ROC Curves (AUC) and Confusion Matrix to balance accuracy (not rejecting good clients) and rejection (identifying the maximum number of defaulters).
+  * Acceptance Strategy and Impact Analysis: Calculation of thresholds based on acceptance quantiles (e.g., 85%) to align technical predictions with the bank's business objectives and measure the bad loan rate.
+  * Calibration and Expected Loss: Evaluation of the Calibration Curve to ensure that probabilities are realistic and calculation of Expected Loss (EL) by integrating Probability of Default (PD), Exposure (EAD), and Loss Severity (LGD).
+
 ## 🧰 Tech Stack
 
 Language: Python
